@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html>
+<head><style>
+    body {
+        background-color: rgb(0, 105, 243);
+        color: white;
+    }
+</style><h1>WORLD CLASS</h1>
+<h2>PEOPLE TOURISM</h2>
+<h3>LET's began</h3>
+<h4>SEE THIS</h4>
+<h5>YOU KNOW</h5>
+<h6>                                                               This is</h6>
+    <title>My First Website</title>
+</head>
+<body>
+    <h1>Hello BRO!</h1>Welcome to mikey Website
+    <p>I am learning HTML.</p>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Colour Website</title>
+
+    <style>
+        body {
+            background-color: blue;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+            padding: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to My Website!</h1>
+
+    <h2>Choose Your Background</h2>
+
+    <input type="color" id="colorPicker">
+
+    <script>
+        const picker = document.getElementById("colorPicker");
+
+        picker.addEventListener("input", function() {
+            document.body.style.backgroundColor = picker.value;
+        });
+    </script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            overflow: hidden;
+            background: #080817;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        /* Mouse following background */
+
+        .glow {
+            position: fixed;
+            width: 450px;
+            height: 450px;
+            border-radius: 50%;
+            background: radial-gradient(
+                circle,
+                rgba(0, 120, 255, 0.35),
+                rgba(120, 0, 255, 0.15),
+                transparent 70%
+            );
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+            z-index: 0;
+            transition: background 0.5s;
+        }
+
+        /* Main interface */
+
+        .container {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            padding: 50px 30px;
+            width: 90%;
+            max-width: 600px;
+            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: 25px;
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 0 50px rgba(0,100,255,0.12);
+        }
+
+        h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+            background: linear-gradient(
+                90deg, #00d4ff, #a855f7, #00d4ff
+            );
+            background-size: 200%;
+            color: transparent;
+            background-clip: text;
+            animation: shine 4s linear infinite;
+        }
+
+        p {
+            color: #c5c5dc;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        button {
+            margin-top: 25px;
+            padding: 13px 28px;
+            border: 1px solid #6c63ff;
+            border-radius: 30px;
+            color: white;
+            background: linear-gradient(90deg, #2563eb, #9333ea);
+            cursor: pointer;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 25px #743bff;
+        }
+
+        /* Floating circles */
+
+        .circle {
+            position: fixed;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 1;
+            filter: blur(2px);
+            animation: float 7s ease-in-out infinite alternate;
+        }
+
+        .one {
+            width: 100px;
+            height: 100px;
+            background: #4f46e5;
+            top: 12%;
+            left: 12%;
+            opacity: 0.3;
+        }
+
+        .two {
+            width: 140px;
+            height: 140px;
+            background: #9333ea;
+            bottom: 10%;
+            right: 10%;
+            opacity: 0.25;
+            animation-delay: 2s;
+        }
+
+        @keyframes float {
+            from { transform: translateY(0px); }
+            to { transform: translateY(-45px); }
+        }
+
+        @keyframes shine {
+            from { background-position: 0%; }
+            to { background-position: 200%; }
+        }
+
+        @media (max-width: 500px) {
+            h1 { font-size: 32px; }
+            .container { padding: 35px 20px; }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="glow" id="glow"></div>
+
+    <div class="circle one"></div>
+    <div class="circle two"></div>
+
+    <div class="container">
+
+        <h1>WELCOME TO MY WEBSITE</h1>
+
+        <p>
+            Explore a beautiful interactive world.
+            Move your mouse and watch the magic!
+        </p>
+
+        <button onclick="changeColor()">
+            Change Background
+        </button>
+
+    </div>
+
+    <script>
+
+        const glow = document.getElementById("glow");
+
+        document.addEventListener("mousemove", function(event) {
+
+            const x = event.clientX;
+            const y = event.clientY;
+
+            glow.style.left = x + "px";
+            glow.style.top = y + "px";
+
+        });
+
+        function changeColor() {
+
+           function changeColor() {
+    glow.style.animationDuration = "2s";
+}5, 150, 0, 0.35)"
+            ];
+
+            const randomColor =
+                colors[Math.floor(Math.random() * colors.length)];
+
+            glow.style.background =
+                "radial-gradient(circle, " +
+                randomColor +
+                ", transparent 70%)";
+        }
+
+    </script>
+.glow {
+</body>
+</html>
+
+
+</body>
+</html>
